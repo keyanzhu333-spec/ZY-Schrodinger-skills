@@ -1,0 +1,4 @@
+interface:
+  display_name: "ZY-Schrodinger skills"
+  short_description: "Schrödinger 十二合一技能，支持分子对接、虚拟筛选、抗体与酶工程及 CNS 三维制图"
+  default_prompt: "使用 $zy-schrodinger-skills 调用本机已授权的 Schrödinger 套件 完成指定分子对接、虚拟筛选或蛋白/抗体工程计算，并参照内置 CNS 参考图集生成全套 3D 结构图、统计图与中文汇总报告。"
